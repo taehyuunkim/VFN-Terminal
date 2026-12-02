@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T11:08:20.297378+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T08:56:37.419682+00:00",
   "items": [
     {
       "time": "",
@@ -77,6 +77,18 @@
     {
       "time": "",
       "ticker": "",
+      "company": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry"
+    },
+    {
+      "time": "",
+      "ticker": "",
       "company": "The Brink’s Company / NCR Atleos Corporation merger inquiry",
       "event_type": "M&A",
       "status": "Live",
@@ -121,18 +133,6 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry"
     },
     {
       "time": "",
