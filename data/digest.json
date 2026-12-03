@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T18:56:54.470261+00:00",
+  "updated_at": "2026-12-03T21:43:44.982607+00:00",
   "items": [
     {
       "time": "",
@@ -143,18 +143,6 @@
       ],
       "importance": "high",
       "url": "https://www.ftc.gov/enforcement/submit-merger-antitrust-comment"
-    },
-    {
-      "time": "",
-      "source": "FTC — Competition",
-      "headline": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst"
     },
     {
       "time": "",
@@ -507,6 +495,18 @@
     {
       "time": "",
       "source": "Competition Bureau Canada",
+      "headline": "Competition Bureau seeks feedback on proposed changes to merger filing fees",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-feedback-on-proposed-changes-to-merger-filing-fees.html"
+    },
+    {
+      "time": "",
+      "source": "Competition Bureau Canada",
       "headline": "Competition Bureau seeks to block Cintas' proposed acquisition of UniFirst",
       "summary": "Open the linked source for the full report.",
       "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
@@ -616,18 +616,6 @@
     },
     {
       "time": "",
-      "source": "FTC — Competition",
-      "headline": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst"
-    },
-    {
-      "time": "",
       "source": "UK CMA — Mergers",
       "headline": "Co-operative Group / Southern Co-operative merger inquiry",
       "summary": "Open the linked source for the full report.",
@@ -673,6 +661,18 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "Global / Alight merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
     }
   ]
 }
