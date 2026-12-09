@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T22:22:10.082485+00:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T02:49:04.821400+00:00",
   "items": [
     {
       "time": "",
@@ -80,18 +80,6 @@
     },
     {
       "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
-      "summary": "LaunchNotes founders join Dotwork's leadership team in the company's second acquisition this quarter. GEORGETOWN, Texas, Dec. 8, 2026 /PRNewswire/ -- Dotwork, an AI-native enterprise operating platform, today announced it has acquired LaunchNotes, the product communication and...",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html"
-    },
-    {
-      "time": "",
       "source": "Competition Bureau Canada",
       "headline": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition in oil and gas industry",
       "summary": "Open the linked source for the full report.",
@@ -103,18 +91,6 @@
       ],
       "importance": "high",
       "url": "https://www.canada.ca/en/competition-bureau/news/2026/04/competition-bureau-obtains-a-court-order-to-advance-investigation-into-keyeras-proposed-acquisition-in-oil-and-gas-industry.html"
-    },
-    {
-      "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
-      "summary": "LaunchNotes founders join Dotwork's leadership team in the company's second acquisition this quarter. GEORGETOWN, Texas, Dec. 8, 2026 /PRNewswire/ -- Dotwork, an AI-native enterprise operating platform, today announced it has acquired LaunchNotes, the product communication and...",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html"
     },
     {
       "time": "",
@@ -141,6 +117,20 @@
       ],
       "importance": "high",
       "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+    },
+    {
+      "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
+      "summary": "CD Valet data shows rate increases outnumber decreases more than 8 to 1 as markets expect a quarter-point Fed hike on December 9. SEATTLE, Dec. 8, 2026 /PRNewswire/ -- CD rates are rising as banks and credit unions prepare for an expected Federal Reserve rate hike. According to CD Valet...",
+      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
+      "asset_classes": [
+        "Macro",
+        "Credit",
+        "Cross-Asset"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html"
     },
     {
       "time": "",
@@ -621,6 +611,20 @@
       ],
       "importance": "high",
       "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+    },
+    {
+      "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
+      "summary": "CD Valet data shows rate increases outnumber decreases more than 8 to 1 as markets expect a quarter-point Fed hike on December 9. SEATTLE, Dec. 8, 2026 /PRNewswire/ -- CD rates are rising as banks and credit unions prepare for an expected Federal Reserve rate hike. According to CD Valet...",
+      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
+      "asset_classes": [
+        "Macro",
+        "Credit",
+        "Cross-Asset"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html"
     },
     {
       "time": "",
