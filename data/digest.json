@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T02:49:04.821400+00:00",
+  "updated_at": "2026-12-09T07:02:42.081240+00:00",
   "items": [
     {
       "time": "",
@@ -117,20 +117,6 @@
       ],
       "importance": "high",
       "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
-    },
-    {
-      "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
-      "summary": "CD Valet data shows rate increases outnumber decreases more than 8 to 1 as markets expect a quarter-point Fed hike on December 9. SEATTLE, Dec. 8, 2026 /PRNewswire/ -- CD rates are rising as banks and credit unions prepare for an expected Federal Reserve rate hike. According to CD Valet...",
-      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
-      "asset_classes": [
-        "Macro",
-        "Credit",
-        "Cross-Asset"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html"
     },
     {
       "time": "",
@@ -614,20 +600,6 @@
     },
     {
       "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
-      "summary": "CD Valet data shows rate increases outnumber decreases more than 8 to 1 as markets expect a quarter-point Fed hike on December 9. SEATTLE, Dec. 8, 2026 /PRNewswire/ -- CD rates are rising as banks and credit unions prepare for an expected Federal Reserve rate hike. According to CD Valet...",
-      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
-      "asset_classes": [
-        "Macro",
-        "Credit",
-        "Cross-Asset"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html"
-    },
-    {
-      "time": "",
       "source": "FTC — Competition",
       "headline": "Premerger Notification Program",
       "summary": "Open the linked source for the full report.",
@@ -673,6 +645,30 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "Co-operative Group / Southern Co-operative merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "Healthcare Ireland / Hutchinson Homes merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry"
     }
   ]
 }
