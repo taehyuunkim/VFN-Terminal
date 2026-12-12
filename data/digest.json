@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T11:44:18.379091+00:00",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T04:09:21.540949+00:00",
   "items": [
     {
       "time": "",
@@ -529,6 +529,18 @@
     {
       "time": "",
       "source": "Competition Bureau Canada",
+      "headline": "Statement by the Interim Commissioner of Competition on the abandoned Nortera-B&G Foods Canada merger",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/10/statement-by-the-interim-commissioner-of-competition-on-the-abandoned-nortera-bg-foods-canada-merger.html"
+    },
+    {
+      "time": "",
+      "source": "Competition Bureau Canada",
       "headline": "Media advisory: Competition Bureau to hold technical briefing on challenge of Nortera’s proposed acquisition of B&G’s Green Giant and Le Sieur Canadian vegetable business",
       "summary": "Open the linked source for the full report.",
       "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
@@ -573,18 +585,6 @@
       ],
       "importance": "high",
       "url": "https://www.canada.ca/en/competition-bureau/news/2026/05/competition-bureau-challenges-keyeras-proposed-acquisition-at-a-critical-canadian-energy-hub.html"
-    },
-    {
-      "time": "",
-      "source": "Competition Bureau Canada",
-      "headline": "Competition Bureau announces adjustment to merger review filing fee, effective April 1, 2026",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.canada.ca/en/competition-bureau/news/2026/03/competition-bureau-announces-adjustment-to-merger-review-filing-fee-effective-april-1-2026.html"
     },
     {
       "time": "",
