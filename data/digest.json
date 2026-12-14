@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T09:45:14.033815+00:00",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T02:27:50.112654+00:00",
   "items": [
     {
       "time": "",
@@ -117,6 +117,20 @@
       ],
       "importance": "high",
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+    },
+    {
+      "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "bpx energy and SOCAR reach agreements for US natural gas development",
+      "summary": "MIAMI, Dec. 13, 2026 /PRNewswire/ -- bp today announced a definitive agreement and a framework agreement with SOCAR Haynesville Energy LLC, a wholly owned US subsidiary of the State Oil Company of the Republic of Azerbaijan (\"SOCAR\"). These agreements cover natural gas assets in North...",
+      "investment_takeaway": "Investor read: identify the first-order change to earnings, balance-sheet risk, industry structure, catalyst timing or discount rate before assessing the market reaction.",
+      "asset_classes": [
+        "Macro",
+        "Equity",
+        "Cross-Asset"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html"
     },
     {
       "time": "",
@@ -600,6 +614,20 @@
     },
     {
       "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "bpx energy and SOCAR reach agreements for US natural gas development",
+      "summary": "MIAMI, Dec. 13, 2026 /PRNewswire/ -- bp today announced a definitive agreement and a framework agreement with SOCAR Haynesville Energy LLC, a wholly owned US subsidiary of the State Oil Company of the Republic of Azerbaijan (\"SOCAR\"). These agreements cover natural gas assets in North...",
+      "investment_takeaway": "Investor read: identify the first-order change to earnings, balance-sheet risk, industry structure, catalyst timing or discount rate before assessing the market reaction.",
+      "asset_classes": [
+        "Macro",
+        "Equity",
+        "Cross-Asset"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html"
+    },
+    {
+      "time": "",
       "source": "FTC — Competition",
       "headline": "Premerger Notification Program",
       "summary": "Open the linked source for the full report.",
@@ -645,30 +673,6 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "Macquarie Asset Management / Energy Assets Group merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "McCormick / Unilever merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
     }
   ]
 }
