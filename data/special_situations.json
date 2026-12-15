@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T10:09:00.521183+00:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T08:36:41.145096+00:00",
   "items": [
     {
       "time": "",
@@ -85,6 +85,18 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "AkzoNobel / Axalta merger inquiry",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
     },
     {
       "time": "",
@@ -193,18 +205,6 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "AkzoNobel / Axalta merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
     },
     {
       "time": "",

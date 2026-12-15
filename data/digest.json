@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T10:09:00.520235+00:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T08:36:41.144261+00:00",
   "items": [
     {
       "time": "",
@@ -120,6 +120,18 @@
     },
     {
       "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI",
+      "summary": "MADRID, Dec. 15, 2026 /PRNewswire/ -- Zinco, an AI-native professional services firm for small and medium-sized enterprises (SMEs), has raised $25 million in Series A funding led by Left Lane Capital, with continued participation from Concept Ventures. Zinco acquires and integrates...",
+      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/zinco-raises-25m-led-by-left-lane-capital-to-reinvent-professional-services-for-european-smes-with-ai-302967567.html"
+    },
+    {
+      "time": "",
       "source": "FTC — Competition",
       "headline": "Premerger Notification Program",
       "summary": "Open the linked source for the full report.",
@@ -153,6 +165,18 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "AkzoNobel / Axalta merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
     },
     {
       "time": "",
@@ -261,18 +285,6 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "AkzoNobel / Axalta merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
     },
     {
       "time": "",
@@ -600,6 +612,18 @@
     },
     {
       "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI",
+      "summary": "MADRID, Dec. 15, 2026 /PRNewswire/ -- Zinco, an AI-native professional services firm for small and medium-sized enterprises (SMEs), has raised $25 million in Series A funding led by Left Lane Capital, with continued participation from Concept Ventures. Zinco acquires and integrates...",
+      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/zinco-raises-25m-led-by-left-lane-capital-to-reinvent-professional-services-for-european-smes-with-ai-302967567.html"
+    },
+    {
+      "time": "",
       "source": "FTC — Competition",
       "headline": "Premerger Notification Program",
       "summary": "Open the linked source for the full report.",
@@ -637,38 +661,14 @@
     {
       "time": "",
       "source": "UK CMA — Mergers",
-      "headline": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
+      "headline": "AkzoNobel / Axalta merger inquiry",
       "summary": "Open the linked source for the full report.",
       "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
       "asset_classes": [
         "Equity"
       ],
       "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "BT / TalkTalk merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "Macquarie Asset Management / Energy Assets Group merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
+      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
     }
   ]
 }
