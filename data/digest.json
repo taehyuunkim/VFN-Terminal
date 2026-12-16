@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T20:16:28.300288+00:00",
+  "updated_at": "2026-12-16T23:29:14.120900+00:00",
   "items": [
     {
       "time": "",
@@ -129,6 +129,18 @@
       ],
       "importance": "high",
       "url": "https://www.ftc.gov/enforcement/submit-merger-antitrust-comment"
+    },
+    {
+      "time": "",
+      "source": "FTC — Competition",
+      "headline": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot"
     },
     {
       "time": "",
@@ -600,6 +612,18 @@
     },
     {
       "time": "",
+      "source": "FTC — Competition",
+      "headline": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot"
+    },
+    {
+      "time": "",
       "source": "UK CMA — Mergers",
       "headline": "Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry",
       "summary": "Open the linked source for the full report.",
@@ -645,30 +669,6 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "AkzoNobel / Axalta merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
     }
   ]
 }
