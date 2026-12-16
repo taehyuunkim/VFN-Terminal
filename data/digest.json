@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T05:00:46.029606+00:00",
+  "updated_at": "2026-12-16T08:07:07.084928+00:00",
   "items": [
     {
       "time": "",
@@ -52,6 +52,18 @@
     },
     {
       "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Axiom GRC acquires VeraSafe, accelerating its journey to become an international leader in cybersecurity, data privacy, AI risk and compliance management",
+      "summary": "LONDON, Dec. 16, 2026 /PRNewswire/ -- Axiom GRC, the international governance, risk and compliance (GRC) platform, today announces the acquisition of VeraSafe LLC, a US-headquartered leader in data privacy, data protection and AI compliance. The acquisition further strengthens Axiom's...",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/axiom-grc-acquires-verasafe-accelerating-its-journey-to-become-an-international-leader-in-cybersecurity-data-privacy-ai-risk-and-compliance-management-302968663.html"
+    },
+    {
+      "time": "",
       "source": "European Commission — Mergers",
       "headline": "Commission unconditionally approves UniCredit's acquisition of Commerzbank",
       "summary": "Open the linked source for the full report.",
@@ -63,6 +75,18 @@
       ],
       "importance": "high",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2440"
+    },
+    {
+      "time": "",
+      "source": "PR Newswire — General Business",
+      "headline": "Axiom GRC acquires VeraSafe, accelerating its journey to become an international leader in cybersecurity, data privacy, AI risk and compliance management",
+      "summary": "LONDON, Dec. 16, 2026 /PRNewswire/ -- Axiom GRC, the international governance, risk and compliance (GRC) platform, today announces the acquisition of VeraSafe LLC, a US-headquartered leader in data privacy, data protection and AI compliance. The acquisition further strengthens Axiom's...",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.prnewswire.com/news-releases/axiom-grc-acquires-verasafe-accelerating-its-journey-to-become-an-international-leader-in-cybersecurity-data-privacy-ai-risk-and-compliance-management-302968663.html"
     },
     {
       "time": "",
@@ -645,30 +669,6 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "BT / TalkTalk merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "Macquarie Asset Management / Energy Assets Group merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
     }
   ]
 }
