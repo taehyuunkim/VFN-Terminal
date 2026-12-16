@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T16:11:20.460227+00:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T05:00:46.029606+00:00",
   "items": [
     {
       "time": "",
@@ -80,18 +80,6 @@
     },
     {
       "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Foreword Companies Acquires One Point Partitions, Accelerating Its Expansion as a National Commercial Construction Powerhouse",
-      "summary": "Strategic acquisition brings together two established restroom partition brands, strengthening Foreword's national footprint and advancing its vision to transform how commercial construction products are purchased and delivered. GALLATIN, Tenn., Dec. 15, 2026 /PRNewswire/ -- Foreword...",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/foreword-companies-acquires-one-point-partitions-accelerating-its-expansion-as-a-national-commercial-construction-powerhouse-302966749.html"
-    },
-    {
-      "time": "",
       "source": "Competition Bureau Canada",
       "headline": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition in oil and gas industry",
       "summary": "Open the linked source for the full report.",
@@ -106,18 +94,6 @@
     },
     {
       "time": "",
-      "source": "PR Newswire — General Business",
-      "headline": "Foreword Companies Acquires One Point Partitions, Accelerating Its Expansion as a National Commercial Construction Powerhouse",
-      "summary": "Strategic acquisition brings together two established restroom partition brands, strengthening Foreword's national footprint and advancing its vision to transform how commercial construction products are purchased and delivered. GALLATIN, Tenn., Dec. 15, 2026 /PRNewswire/ -- Foreword...",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.prnewswire.com/news-releases/foreword-companies-acquires-one-point-partitions-accelerating-its-expansion-as-a-national-commercial-construction-powerhouse-302966749.html"
-    },
-    {
-      "time": "",
       "source": "Competition Bureau Canada",
       "headline": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition in oil and gas industry",
       "summary": "Open the linked source for the full report.",
@@ -129,18 +105,6 @@
       ],
       "importance": "high",
       "url": "https://www.canada.ca/en/competition-bureau/news/2026/04/competition-bureau-obtains-a-court-order-to-advance-investigation-into-keyeras-proposed-acquisition-in-oil-and-gas-industry.html"
-    },
-    {
-      "time": "",
-      "source": "The Guardian — Business",
-      "headline": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
-      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
-      "asset_classes": [
-        "Macro"
-      ],
-      "importance": "high",
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
     {
       "time": "",
@@ -612,18 +576,6 @@
     },
     {
       "time": "",
-      "source": "The Guardian — Business",
-      "headline": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
-      "investment_takeaway": "Macro read: translate the release into the growth/inflation/discount-rate path, then identify sectors or capital structures most sensitive to the change.",
-      "asset_classes": [
-        "Macro"
-      ],
-      "importance": "high",
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
-    },
-    {
-      "time": "",
       "source": "FTC — Competition",
       "headline": "Premerger Notification Program",
       "summary": "Open the linked source for the full report.",
@@ -669,6 +621,54 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "AkzoNobel / Axalta merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "BT / TalkTalk merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry"
+    },
+    {
+      "time": "",
+      "source": "UK CMA — Mergers",
+      "headline": "Macquarie Asset Management / Energy Assets Group merger inquiry",
+      "summary": "Open the linked source for the full report.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry"
     }
   ]
 }
