@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T02:42:41.135999+00:00",
+  "updated_at": "2026-12-17T17:12:51.762072+00:00",
   "items": [
     {
       "time": "",
@@ -77,14 +77,26 @@
     {
       "time": "",
       "ticker": "",
-      "company": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant D",
+      "company": "Healthcare Ireland / Hutchinson Homes merger inquiry",
       "event_type": "M&A",
       "status": "Live",
       "signal": "NEW",
       "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "FTC — Competition",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot"
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
     },
     {
       "time": "",
@@ -149,18 +161,6 @@
     {
       "time": "",
       "ticker": "",
-      "company": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
       "company": "Macquarie Asset Management / Energy Assets Group merger inquiry",
       "event_type": "M&A",
       "status": "Live",
@@ -185,18 +185,6 @@
     {
       "time": "",
       "ticker": "",
-      "company": "Healthcare Ireland / Hutchinson Homes merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
       "company": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
       "event_type": "M&A",
       "status": "Live",
@@ -217,6 +205,18 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Global / Alight merger inquiry",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
     }
   ]
 }
