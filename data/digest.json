@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T23:29:14.120900+00:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T02:42:41.135077+00:00",
   "items": [
     {
       "time": "",
@@ -80,6 +80,18 @@
     },
     {
       "time": "",
+      "source": "NYT — Business",
+      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html"
+    },
+    {
+      "time": "",
       "source": "Competition Bureau Canada",
       "headline": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition in oil and gas industry",
       "summary": "Open the linked source for the full report.",
@@ -91,6 +103,18 @@
       ],
       "importance": "high",
       "url": "https://www.canada.ca/en/competition-bureau/news/2026/04/competition-bureau-obtains-a-court-order-to-advance-investigation-into-keyeras-proposed-acquisition-in-oil-and-gas-industry.html"
+    },
+    {
+      "time": "",
+      "source": "NYT — Business",
+      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
+      "asset_classes": [
+        "Equity"
+      ],
+      "importance": "high",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html"
     },
     {
       "time": "",
@@ -645,30 +669,6 @@
       ],
       "importance": "high",
       "url": "https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "McCormick / Unilever merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
-    },
-    {
-      "time": "",
-      "source": "UK CMA — Mergers",
-      "headline": "nexfibre / Substantial merger inquiry",
-      "summary": "Open the linked source for the full report.",
-      "investment_takeaway": "Event-driven read: verify consideration, financing, vote requirements, regulatory conditions, termination rights and the next dated closing milestone.",
-      "asset_classes": [
-        "Equity"
-      ],
-      "importance": "high",
-      "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
     }
   ]
 }
