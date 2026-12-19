@@ -1,7 +1,31 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T01:32:33.363580+00:00",
+  "updated_at": "2026-12-19T15:52:59.099885+00:00",
   "items": [
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Acquisitions, Mergers and Takeovers",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "PR Newswire — M&A",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Restructuring & Recapitalization",
+      "event_type": "Restructuring",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "PR Newswire — M&A",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/restructuring-recapitalization-list/"
+    },
     {
       "time": "",
       "ticker": "",
@@ -13,6 +37,18 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "European Commission — Mergers",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2440"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "Competition Bureau Canada",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/04/competition-bureau-obtains-a-court-order-to-advance-investigation-into-keyeras-proposed-acquisition-in-oil-and-gas-industry.html"
     },
     {
       "time": "",
@@ -181,42 +217,6 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Mari / ATG Entertainment merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Pilgrim’s / Walkers Deli & Sausage Co merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/pilgrims-slash-walkers-deli-and-sausage-co-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "ABP / Dovecote Park merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/abp-slash-dovecote-park-merger-inquiry"
     }
   ]
 }
