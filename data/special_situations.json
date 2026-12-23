@@ -1,30 +1,18 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T22:15:46.491134+00:00",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T02:46:54.532014+00:00",
   "items": [
     {
       "time": "",
       "ticker": "",
-      "company": "Acquisitions, Mergers and Takeovers",
+      "company": "Competition Bureau obtains a court order to advance investigation into Keyera’s proposed acquisition",
       "event_type": "M&A",
       "status": "Live",
       "signal": "NEW",
       "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "PR Newswire — M&A",
-      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Restructuring & Recapitalization",
-      "event_type": "Restructuring",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "PR Newswire — M&A",
-      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/restructuring-recapitalization-list/"
+      "source": "Competition Bureau Canada",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/04/competition-bureau-obtains-a-court-order-to-advance-investigation-into-keyeras-proposed-acquisition-in-oil-and-gas-industry.html"
     },
     {
       "time": "",
@@ -217,6 +205,18 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Pilgrim’s / Walkers Deli & Sausage Co merger inquiry",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "UK CMA — Mergers",
+      "url": "https://www.gov.uk/cma-cases/pilgrims-slash-walkers-deli-and-sausage-co-merger-inquiry"
     }
   ]
 }
