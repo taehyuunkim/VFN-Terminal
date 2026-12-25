@@ -1,7 +1,31 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T22:05:03.267827+00:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T02:43:49.994769+00:00",
   "items": [
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Acquisitions, Mergers and Takeovers",
+      "event_type": "M&A",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "PR Newswire — M&A",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/"
+    },
+    {
+      "time": "",
+      "ticker": "",
+      "company": "Restructuring & Recapitalization",
+      "event_type": "Restructuring",
+      "status": "Live",
+      "signal": "NEW",
+      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
+      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
+      "source": "PR Newswire — M&A",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/restructuring-recapitalization-list/"
+    },
     {
       "time": "",
       "ticker": "",
@@ -193,30 +217,6 @@
       "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
       "source": "UK CMA — Mergers",
       "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Global / Alight merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry"
-    },
-    {
-      "time": "",
-      "ticker": "",
-      "company": "Mari / ATG Entertainment merger inquiry",
-      "event_type": "M&A",
-      "status": "Live",
-      "signal": "NEW",
-      "why_it_matters": "Potential special-situations signal detected. Verify terms, consideration, financing, approvals and whether this changes standalone or deal-case value.",
-      "next_step": "Open the primary source and identify the next dated catalyst or gating condition.",
-      "source": "UK CMA — Mergers",
-      "url": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
     }
   ]
 }
